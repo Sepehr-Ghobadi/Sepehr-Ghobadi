@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi there, I'm Sepehr Ghobadi 👋
 
-<!--
-**Sepehr-Ghobadi/Sepehr-Ghobadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Medical Laboratory Sciences** graduate and a **Bioinformatics & Systems Biology** researcher focused on cancer transcriptomics, gene regulatory and protein-protein interaction networks, and computational drug response.
 
-Here are some ideas to get you started:
+My work pairs a clinical laboratory background with quantitative omics analysis to explore molecular signatures and resistance mechanisms in cancer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔬 Research Interests
+- **Cancer Transcriptomics & Systems Biology:** Differential gene expression, functional pathway enrichment, and gene regulatory / protein-protein interaction (PPI) network analysis in breast cancer and drug resistance.
+- **Computational Biomarker & Pathway Discovery:** Integrating transcriptomic signatures and network topology to prioritize candidate genes and biological pathways.
+- **Clinical & Translational Context:** Grounding data interpretation in clinical laboratory diagnostics, quality control, and biological variability.
+
+---
+
+### 🛠️ Tools & Technologies
+- **Transcriptomics & Statistical Analysis:** `R`, `DESeq2`, `limma`, `edgeR`, `clusterProfiler`, `fgsea`, `enrichplot`, `org.Hs.eg.db`, `GEO2R`
+- **Network & Pathway Analysis:** `Cytoscape`, `STRING`, `Enrichr`, `Metascape`
+- **Data Sources:** `NCBI GEO`, `TCGA`
+
+---
+
+### 📫 Connect & Academic Profiles
+- **ORCID:** (https://orcid.org/0009-0002-2579-6810)
+- **Email:** (mailto:sghobadi20@gmail.com)
