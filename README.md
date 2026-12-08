@@ -22,4 +22,5 @@ My work pairs a clinical laboratory background with quantitative omics analysis 
 
 ### 📫 Connect & Academic Profiles
 - **ORCID:** (https://orcid.org/0009-0002-2579-6810)
+**LinkedIn:** (https://www.linkedin.com/in/sepehr--ghobadi/)
 - **Email:** (sghobadi20@gmail.com)
